@@ -11,7 +11,7 @@ public class AngryAngerState : AngerState
             new FanAttack(anger.objectPooler, projectileSpeed, 0.25f),
             new DoubleSpiralAttack(anger.objectPooler, projectileSpeed),
             new HealingAttack(anger.objectPooler),
-            new WallAttack(anger.objectPooler, projectileSpeed),
+            new TargetedAttack(anger.objectPooler, projectileSpeed, anger.player),
             new RandomAttack(anger.objectPooler, projectileSpeed),
             new RingAttack(anger.objectPooler, projectileSpeed, 0.25f)
         };
@@ -19,13 +19,13 @@ public class AngryAngerState : AngerState
         attackDuration = 0.1f;
         teleDuration = 1f;
         restDuration = 1f;
-        switchDuration = 5f;
+        switchDuration = 2f;
 
-        healthGate = 250;
+        healthGate = 800;
     }
 
     public override void SwitchState(AngerStateManager anger)
     {
-
+        anger.SwitchState(anger.desperateState);
     }
 }

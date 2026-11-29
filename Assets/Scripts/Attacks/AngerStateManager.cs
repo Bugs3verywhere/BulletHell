@@ -14,6 +14,7 @@ public class AngerStateManager : MonoBehaviour
     private AngerState currentState;
     public AngerState standardState = new StandardAngerState();
     public AngerState angryState = new AngryAngerState();
+    public AngerState desperateState = new DesperateAngerState();
 
     private void Awake() => enemyHealth = GetComponent<Health>();
 

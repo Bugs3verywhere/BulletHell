@@ -20,7 +20,7 @@ public class StandardAngerState : AngerState
         restDuration = 1.5f;
         switchDuration = 2f;
 
-        healthGate = 990;
+        healthGate = 900;
     }
 
     public override void SwitchState(AngerStateManager anger)
