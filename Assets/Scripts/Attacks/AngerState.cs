@@ -74,6 +74,7 @@ public abstract class AngerState
                 switchTime += Time.deltaTime;
                 if (switchTime >= switchDuration)
                 {
+                    enemyHealth.HealthChange -= HealthCheck;
                     SwitchState(anger);
                 }
                 break;

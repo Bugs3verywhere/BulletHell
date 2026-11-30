@@ -18,7 +18,11 @@ public abstract class Projectile : MonoBehaviour
 
     public void InitialiseReturn(Action returnToPool) => this.returnToPool = returnToPool;
 
-    public void ReturnToPool() => returnToPool?.Invoke();
+    public void ReturnToPool()
+    {
+        if (!gameObject.activeSelf) return;
+        returnToPool?.Invoke();
+    }
 
     private void OnEnable()
     {
