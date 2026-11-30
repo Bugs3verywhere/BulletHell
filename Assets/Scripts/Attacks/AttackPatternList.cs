@@ -5,7 +5,6 @@ public enum AttackPatternList
     Targeted,
     Healing,
     DoubleSpiral,
-    Wall,
     Random,
     Ring
 }

@@ -27,6 +27,7 @@ public abstract class AngerState
 
     public void EnterState(AngerStateManager anger, Health enemyHealth)
     {
+        this.enemyHealth = enemyHealth;
         InitialiseState(anger, enemyHealth);
         BeginAttack(anger, availableAttackPatterns[0]);
         enemyHealth.HealthChange += HealthCheck;
