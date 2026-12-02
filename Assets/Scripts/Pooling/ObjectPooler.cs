@@ -1,6 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+// AI helped restructure here
+
 public class ObjectPooler
 {
     private Dictionary<ProjectileList, ProjectileFactory> factories;

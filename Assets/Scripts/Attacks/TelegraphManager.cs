@@ -1,6 +1,8 @@
 using System.Collections;
 using UnityEngine;
 
+// AI helped make this more readable
+
 public class TelegraphManager : MonoBehaviour
 {
     [SerializeField] private SpriteRenderer teleRenderer;
