@@ -12,6 +12,7 @@ public class Player : MonoBehaviour
     private Vector2 playerMovement;
 
     public bool isFiring => playerInput.Player.Attack.IsPressed();
+    public bool hasReset => playerInput.Player.Interact.IsPressed();
 
     void Awake()
     {

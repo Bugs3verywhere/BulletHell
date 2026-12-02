@@ -364,7 +364,6 @@ GameObject:
   - component: {fileID: 293268556}
   - component: {fileID: 293268555}
   - component: {fileID: 293268559}
-  - component: {fileID: 293268557}
   - component: {fileID: 293268558}
   - component: {fileID: 293268560}
   m_Layer: 0
@@ -450,18 +449,6 @@ Transform:
   - {fileID: 589193146}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &293268557
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 293268553}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ef1d7fb6ee5acf043a5b19120446dbab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy
 --- !u!114 &293268558
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10603,6 +10590,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 44a0530a8c721af48b52b11d2d43f7ca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameEnd
+  player: {fileID: 1507661258}
   playerHealth: {fileID: 1507661263}
   enemyHealth: {fileID: 293268560}
 --- !u!1 &979776615
@@ -11084,7 +11072,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 7e9ddc23af5410244a08f918815daec1, type: 3}
   - {fileID: 21300000, guid: 75528c988a090c04db911bfbb878911a, type: 3}
   - {fileID: 21300000, guid: bf9c42624fae91d41b422a3928c1052d, type: 3}
-  - {fileID: 21300000, guid: 947a197958c8be448a19d91e38bab0c0, type: 3}
   - {fileID: 21300000, guid: fd5ff4b816e2b3e46a4f039dda5b6819, type: 3}
   - {fileID: 21300000, guid: fb0e834dee08b384d8b500329230e595, type: 3}
   teleColor:
